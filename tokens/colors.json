@@ -1,0 +1,12 @@
+{
+  "color": {
+    "navy": { "$type": "color", "$value": "#142B49", "$description": "Symbol, text on light surfaces, dark background" },
+    "coral": { "$type": "color", "$value": "#FF6058", "$description": "Smile and decorative accent, not for body text on white" },
+    "deep-coral": { "$type": "color", "$value": "#C93630", "$description": "Links and primary buttons on light surfaces" },
+    "coral-hover": { "$type": "color", "$value": "#A12722", "$description": "Hover state on light surfaces" },
+    "coral-light": { "$type": "color", "$value": "#FFC0BC", "$description": "Links and secondary text on navy" },
+    "slate": { "$type": "color", "$value": "#52647A", "$description": "Secondary text on light surfaces" },
+    "cloud": { "$type": "color", "$value": "#F2F5F9", "$description": "Soft surface" },
+    "white": { "$type": "color", "$value": "#FFFFFF", "$description": "Surface, text on navy" }
+  }
+}

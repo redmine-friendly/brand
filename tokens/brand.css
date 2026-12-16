@@ -1,0 +1,44 @@
+/* Redmine Friendly brand tokens for documentation and the project website.
+   Not for the Redmine theme or plugins: those use the --rf-* variables of the theme. */
+:root {
+  --rf-brand-navy: #142B49;
+  --rf-brand-coral: #FF6058;
+  --rf-brand-deep-coral: #C93630;
+  --rf-brand-coral-hover: #A12722;
+  --rf-brand-coral-light: #FFC0BC;
+  --rf-brand-slate: #52647A;
+  --rf-brand-cloud: #F2F5F9;
+  --rf-brand-white: #FFFFFF;
+
+  --rf-brand-font: Figtree, system-ui, sans-serif;
+  --rf-brand-font-code: ui-monospace, monospace;
+}
+
+/* Optional base styles: add the class rf-docs to the main content element. */
+.rf-docs {
+  --rf-brand-link: var(--rf-brand-deep-coral);
+  --rf-brand-link-hover: var(--rf-brand-coral-hover);
+  --rf-brand-text: var(--rf-brand-navy);
+  --rf-brand-text-muted: var(--rf-brand-slate);
+  --rf-brand-surface: var(--rf-brand-white);
+  --rf-brand-surface-soft: var(--rf-brand-cloud);
+  background: var(--rf-brand-surface);
+  color: var(--rf-brand-text);
+  font: 400 1rem/1.6 var(--rf-brand-font);
+}
+.rf-docs :is(h1, h2, h3) { font-weight: 700; line-height: 1.2; }
+.rf-docs a { color: var(--rf-brand-link); text-underline-offset: .18em; text-decoration: underline; }
+.rf-docs a:hover { color: var(--rf-brand-link-hover); }
+.rf-docs :focus-visible { outline: 3px solid var(--rf-brand-link); outline-offset: 3px; }
+.rf-docs code { font-family: var(--rf-brand-font-code); }
+
+/* MkDocs Material dark scheme, or the class "dark" elsewhere. */
+[data-md-color-scheme="slate"] .rf-docs,
+.rf-docs.dark {
+  --rf-brand-link: var(--rf-brand-coral-light);
+  --rf-brand-link-hover: var(--rf-brand-white);
+  --rf-brand-text: var(--rf-brand-white);
+  --rf-brand-text-muted: var(--rf-brand-coral-light);
+  --rf-brand-surface: var(--rf-brand-navy);
+  --rf-brand-surface-soft: #203C5D;
+}

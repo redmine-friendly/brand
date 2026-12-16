@@ -1,0 +1,55 @@
+{
+  "organization": "redmine-friendly",
+  "products": [
+    {
+      "id": "theme",
+      "name": "Theme",
+      "repo": "redmine_friendly_theme",
+      "type": "Theme",
+      "subtitle": "Redmine 6 theme",
+      "description": "A modern Redmine theme with sidebar navigation, clear issue statuses and responsive layouts.",
+      "topics": ["redmine", "redmine-friendly", "redmine-theme", "css", "javascript", "issue-tracker", "project-management"]
+    },
+    {
+      "id": "support",
+      "name": "Support",
+      "repo": "redmine_friendly_support",
+      "type": "Companion plugin",
+      "subtitle": "Theme companion",
+      "description": "Companion plugin for Redmine Friendly Theme with inline editing, issue previews and productivity tools.",
+      "topics": ["redmine", "redmine-friendly", "redmine-plugin", "ruby", "ruby-on-rails", "javascript", "issue-tracker", "productivity"]
+    },
+    {
+      "id": "checklists",
+      "name": "Checklists",
+      "repo": "redmine_friendly_checklists",
+      "type": "Plugin",
+      "subtitle": "Issue plugin",
+      "description": "Issue checklists for Redmine with assignees, due dates and per-item history.",
+      "topics": ["redmine", "redmine-friendly", "redmine-plugin", "ruby", "ruby-on-rails", "issue-tracker", "project-management"]
+    },
+    {
+      "id": "my-work",
+      "name": "My Work",
+      "repo": "redmine_friendly_my_work",
+      "type": "Plugin",
+      "subtitle": "Personal workspace",
+      "description": "Personal workspace for Redmine with private tasks, personal planning of issues, a week board and a timer.",
+      "topics": ["redmine", "redmine-friendly", "redmine-plugin", "ruby", "ruby-on-rails", "productivity", "project-management"]
+    },
+    {
+      "id": "recurring-tasks",
+      "name": "Recurring Tasks",
+      "repo": "redmine_friendly_recurring_tasks",
+      "type": "Plugin",
+      "subtitle": "Issue plugin",
+      "description": "Recurring issues for Redmine: closing an issue creates the next occurrence with a shifted due date. No cron job.",
+      "topics": ["redmine", "redmine-friendly", "redmine-plugin", "ruby", "ruby-on-rails", "issue-tracker", "productivity"]
+    }
+  ],
+  "not_products": {
+    "brand": "Brand assets and guidelines",
+    ".github": "Organization profile and shared community files",
+    "redmine_ckeditor5": "Fork of an external project, keeps the identity of its authors"
+  }
+}
