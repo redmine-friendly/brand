@@ -14,7 +14,7 @@ This repository is the single source of truth for the Redmine Friendly brand. Ot
 - Do not edit generated files by hand. Edit `products.json`, the icon or `templates/social-preview.svg` and run `scripts/generate-previews.py`.
 - `products.json` lists every public product. Repositories that are not products belong to `not_products` with a reason.
 - Colours come from `tokens/colors.json`. Keep `tokens/brand.css` in step with it.
-- Do not invent versions, features, statistics or a license for the brand assets.
+- Do not invent versions, features or statistics. Do not change the terms in [LICENSE.md](LICENSE.md) without the owner.
 - Do not publish private repositories, internal addresses or customer data, including in screenshots.
 
 ## Work in product repositories

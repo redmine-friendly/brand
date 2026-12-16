@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- License terms: brand assets reserved with permitted uses, documentation under CC BY 4.0, code under MIT
+
 ## 1.0.0 - 2026-12-16
 
 First public version of the Redmine Friendly identity, variant A1.

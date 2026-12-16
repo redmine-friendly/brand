@@ -4,6 +4,8 @@ Corrections of the documentation, broken links and the scripts are welcome as is
 
 Changes to the logo, the palette or the voice affect every repository. Open an issue first and describe the problem the change solves.
 
+By contributing you agree that your contribution is published under the terms in [LICENSE.md](LICENSE.md).
+
 ## Adding or changing a product
 
 1. Follow the [new repository checklist](docs/new-repository.md).

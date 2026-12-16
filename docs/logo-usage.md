@@ -15,6 +15,8 @@ Prefer SVG. The wordmark is converted to outlines, so it needs no font.
 - Below 160 px of width use the symbol alone.
 - For favicons use the prepared [files](../assets/favicons).
 
+The terms for using the logo are in [LICENSE.md](../LICENSE.md#brand-assets).
+
 ## Do not
 
 - stretch, rotate or redraw the logo

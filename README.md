@@ -64,8 +64,8 @@ The product list, the dark icons and the previews come from [products.json](prod
 
 ## License
 
-No license has been chosen for the logo and the other brand assets yet, so none is granted here. The licenses of the theme and the plugins cover their code and do not extend to the brand assets.
+The logo, icons and previews are **not** under an open-source license: all rights are reserved, but you may use them unmodified to refer to the project. The guidelines and templates are under CC BY 4.0, the scripts, tokens and CSS under MIT. [LICENSE.md](LICENSE.md) has the exact terms.
 
-The Inter font in `scripts/fonts` is used only to generate previews and is licensed under the [SIL Open Font License 1.1](scripts/fonts/Inter-LICENSE.txt).
+The licenses of the theme and the plugins cover their code and do not extend to the brand assets.
 
 Redmine Friendly is an independent community project. It is not affiliated with or endorsed by the Redmine project.
